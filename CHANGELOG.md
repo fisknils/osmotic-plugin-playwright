@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project follows
 [Semantic Versioning](https://semver.org/).
 
+## [1.1.1] - 2026-12-10
+
+### Changed
+
+- Works with osmotic 4 as well as 3: the `osmotic` peer dependency is `^2.0.0 || ^3.0.0 || ^4.0.0`.
+
 ## [1.1.0] - 2026-10-22
 
 ### Added
@@ -47,6 +53,7 @@ All notable changes to this project are documented here. The format is based on
 - One browser shared by all runs, launched on the first rendered request and closed
   after the last run ends. Per-slot proxies, user agents and headers are applied.
 
+[1.1.1]: https://www.npmjs.com/package/osmotic-plugin-playwright/v/1.1.1
 [1.0.2]: https://www.npmjs.com/package/osmotic-plugin-playwright/v/1.0.2
 [1.0.1]: https://www.npmjs.com/package/osmotic-plugin-playwright/v/1.0.1
 [1.0.0]: https://www.npmjs.com/package/osmotic-plugin-playwright/v/1.0.0
