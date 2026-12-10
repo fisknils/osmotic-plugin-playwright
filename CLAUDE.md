@@ -108,10 +108,14 @@ A bugfix may skip the automated test only when one isn't practical, such as for 
 
 ## Pull requests
 
-Changes reach `master` only through pull requests on GitHub. `master` is protected: it needs a pull request, the checks in
-`.github/workflows/test.yml` (`npm test` on Node.js 22 and 24, and the Prettier check) must pass on a branch that is up to
-date with `master`, and force pushes and deleting the branch are blocked, for admins too. No approval is required, since
-GitHub doesn't let authors approve their own pull requests.
+Changes reach `master` only through pull requests on GitHub. `master` is protected: it needs a pull request, the check in
+`.github/workflows/test.yml` (the Prettier check) must pass on a branch that is up to date with `master`, and force pushes
+and deleting the branch are blocked, for admins too. No approval is required, since GitHub doesn't let authors approve
+their own pull requests.
+
+The tests don't run on GitHub: with real browsers on GitHub's runners they failed 2-4 times before passing, so they were
+removed from the workflow. Run `npm test` locally before every merge instead, and say in `PLAN.md` under Verification
+that it passed.
 
 1. Push the branch and open a pull request with `gh pr create`. Use the branch's `PLAN.md` as the description, so the plan
    is kept on GitHub after the file is removed.
